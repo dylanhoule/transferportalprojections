@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from portal.predict import origin_line, player_payload, quantiles, validate_player
+from portal.predict import origin_line, player_payload, quantiles, stayed_share, validate_player
 from test_sim import EFF_MU, UNC
 from portal.models import simulate
 
@@ -41,3 +41,8 @@ def test_schema_rejects_bad_shapes():
 def test_no_origin_stats_gives_null_line():
     assert origin_line({"season": 2027, "origin": "X", "o1_games": 0}) is None
     assert origin_line({"season": 2027, "origin": "X", "o1_games": float("nan")}) is None
+
+
+def test_stayed_share_is_a_fraction():
+    assert stayed_share(1.6, 0.4) == 0.75  # usage sums can exceed 1; the share cannot
+    assert stayed_share(0.0, 0.0) is None

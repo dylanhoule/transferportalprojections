@@ -25,6 +25,11 @@ LOW_CONF_MIN = 50
 STAT_KEYS = COUNTS
 
 
+def stayed_share(prev, leaving):
+    """Fraction of last season's usage at a position that did not enter the portal (None if there was none)."""
+    return round(float(min(max(1 - leaving / prev, 0), 1)), 2) if prev > 0 else None
+
+
 def quantiles(sims):
     return {k: [round(float(x), 1) for x in np.percentile(v, [10, 50, 90])] for k, v in sims.items()}
 
@@ -142,7 +147,7 @@ def main():
                 dests[r["destination"]] = {"line": line, "starter": starter, "move_type": mt,
                                            "p_start": round(float(pstart[i]), 3),
                                            "pass_rate": round(float(r["dest_pass_rate"]), 3),
-                                           "ret_share": round(float(max(r["dest_pos_usage_prev"] - r["dest_pos_usage_leaving"], 0)), 2),
+                                           "ret_share": stayed_share(r["dest_pos_usage_prev"], r["dest_pos_usage_leaving"]),
                                            "incoming": int(r["dest_incoming_same_pos"]),
                                            "low_confidence": art["move_counts"].get(mt, 0) < LOW_CONF_MIN}
             lv = g.drop_duplicates("dest_level").reset_index(drop=True)

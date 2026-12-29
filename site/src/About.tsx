@@ -140,10 +140,6 @@ export default function About() {
           schemes, injuries, or who else a school signs after the projection was built.
         </li>
       </ul>
-      <p className="fine">
-        The full evaluation, including feature importance (SHAP) and results by cycle, is in reports/evaluation.md in the
-        project repository.
-      </p>
     </main>
   )
 }

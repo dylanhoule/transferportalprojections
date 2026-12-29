@@ -36,7 +36,7 @@ export interface Comp {
 
 export interface Dest {
   line: Line; starter: Line; move_type: string; low_confidence: boolean
-  p_start: number; pass_rate: number; ret_share: number; incoming: number
+  p_start: number; pass_rate: number; ret_share: number | null; incoming: number
 }
 
 export interface Player {
