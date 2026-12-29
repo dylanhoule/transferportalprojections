@@ -1,0 +1,603 @@
+{
+ "holdout": 2025,
+ "cv_cycles": [
+  2022,
+  2023,
+  2024
+ ],
+ "stats": [
+  {
+   "position": "QB",
+   "stat": "pass_att",
+   "n": 160,
+   "model_mae": 89.75030906593406,
+   "baseline_mae": 111.76907549643506,
+   "skill": 0.1970023133205866,
+   "coverage80": 0.875,
+   "mean_actual": 106.42541208791208,
+   "label": "Pass att"
+  },
+  {
+   "position": "QB",
+   "stat": "rush_car",
+   "n": 160,
+   "model_mae": 25.59719436813187,
+   "baseline_mae": 28.485493449535415,
+   "skill": 0.10139543787508631,
+   "coverage80": 0.86875,
+   "mean_actual": 30.93830013736264,
+   "label": "Carries"
+  },
+  {
+   "position": "QB",
+   "stat": "pass_cmp",
+   "n": 160,
+   "model_mae": 56.53861263736265,
+   "baseline_mae": 70.0544473241542,
+   "skill": 0.19293328550936129,
+   "coverage80": 0.86875,
+   "mean_actual": 66.4173901098901,
+   "label": "Completions"
+  },
+  {
+   "position": "QB",
+   "stat": "pass_yds",
+   "n": 160,
+   "model_mae": 648.6934265171334,
+   "baseline_mae": 818.3895004687331,
+   "skill": 0.20735367921314507,
+   "coverage80": 0.8625,
+   "mean_actual": 756.1768440934067,
+   "label": "Pass yds"
+  },
+  {
+   "position": "QB",
+   "stat": "pass_td",
+   "n": 160,
+   "model_mae": 4.1348798076923075,
+   "baseline_mae": 5.544142522856697,
+   "skill": 0.25418948184583245,
+   "coverage80": 0.88125,
+   "mean_actual": 4.866576236263736,
+   "label": "Pass TD"
+  },
+  {
+   "position": "QB",
+   "stat": "pass_int",
+   "n": 160,
+   "model_mae": 2.3882486263736262,
+   "baseline_mae": 2.9540476041576786,
+   "skill": 0.19153346648433078,
+   "coverage80": 0.8875,
+   "mean_actual": 2.783853021978022,
+   "label": "INT"
+  },
+  {
+   "position": "QB",
+   "stat": "rush_yds",
+   "n": 160,
+   "model_mae": 84.16462296310493,
+   "baseline_mae": 92.75549439758282,
+   "skill": 0.09261846417048225,
+   "coverage80": 0.825,
+   "mean_actual": 86.38591002747253,
+   "label": "Rush yds"
+  },
+  {
+   "position": "QB",
+   "stat": "rush_td",
+   "n": 160,
+   "model_mae": 1.46082760989011,
+   "baseline_mae": 1.6205354535537786,
+   "skill": 0.09855251442567003,
+   "coverage80": 0.875,
+   "mean_actual": 1.608698489010989,
+   "label": "Rush TD"
+  },
+  {
+   "position": "RB",
+   "stat": "rush_car",
+   "n": 178,
+   "model_mae": 46.75406531670577,
+   "baseline_mae": 48.277329970373735,
+   "skill": 0.03155237985619219,
+   "coverage80": 0.7752808988764045,
+   "mean_actual": 63.30378750463019,
+   "label": "Carries"
+  },
+  {
+   "position": "RB",
+   "stat": "rec",
+   "n": 178,
+   "model_mae": 6.711198913446104,
+   "baseline_mae": 6.806635424175523,
+   "skill": 0.014021099233617162,
+   "coverage80": 0.7808988764044944,
+   "mean_actual": 8.28743672058279,
+   "label": "Receptions"
+  },
+  {
+   "position": "RB",
+   "stat": "rush_yds",
+   "n": 178,
+   "model_mae": 242.55892372486346,
+   "baseline_mae": 250.3564593400432,
+   "skill": 0.03114573370998519,
+   "coverage80": 0.7808988764044944,
+   "mean_actual": 314.2734319051735,
+   "label": "Rush yds"
+  },
+  {
+   "position": "RB",
+   "stat": "rush_td",
+   "n": 178,
+   "model_mae": 2.4274509198666503,
+   "baseline_mae": 2.7281140139271334,
+   "skill": 0.11020913808058819,
+   "coverage80": 0.8651685393258427,
+   "mean_actual": 2.8008118286208177,
+   "label": "Rush TD"
+  },
+  {
+   "position": "RB",
+   "stat": "rec_yds",
+   "n": 178,
+   "model_mae": 53.27249223163565,
+   "baseline_mae": 55.10325821008813,
+   "skill": 0.0332242781628711,
+   "coverage80": 0.7865168539325843,
+   "mean_actual": 62.42856525496975,
+   "label": "Rec yds"
+  },
+  {
+   "position": "RB",
+   "stat": "rec_td",
+   "n": 178,
+   "model_mae": 0.38581923694283243,
+   "baseline_mae": 0.5118598162462135,
+   "skill": 0.24624042619269282,
+   "coverage80": 0.898876404494382,
+   "mean_actual": 0.38495493270774167,
+   "label": "Rec TD"
+  },
+  {
+   "position": "WR",
+   "stat": "rec",
+   "n": 404,
+   "model_mae": 13.055759710586445,
+   "baseline_mae": 15.506751646990624,
+   "skill": 0.15805966279725903,
+   "coverage80": 0.844059405940594,
+   "mean_actual": 17.646337449679034,
+   "label": "Receptions"
+  },
+  {
+   "position": "WR",
+   "stat": "rec_yds",
+   "n": 404,
+   "model_mae": 174.06129011838672,
+   "baseline_mae": 208.14273542338785,
+   "skill": 0.16374073894856478,
+   "coverage80": 0.8811881188118812,
+   "mean_actual": 230.51383282559024,
+   "label": "Rec yds"
+  },
+  {
+   "position": "WR",
+   "stat": "rec_td",
+   "n": 404,
+   "model_mae": 1.397084104014797,
+   "baseline_mae": 1.704821349169384,
+   "skill": 0.1805099668094381,
+   "coverage80": 0.9034653465346535,
+   "mean_actual": 1.5646937221194648,
+   "label": "Rec TD"
+  },
+  {
+   "position": "TE",
+   "stat": "rec",
+   "n": 171,
+   "model_mae": 6.896121714542767,
+   "baseline_mae": 8.344814396447166,
+   "skill": 0.17360394288951286,
+   "coverage80": 0.783625730994152,
+   "mean_actual": 9.493262001156738,
+   "label": "Receptions"
+  },
+  {
+   "position": "TE",
+   "stat": "rec_yds",
+   "n": 171,
+   "model_mae": 79.69017604411734,
+   "baseline_mae": 98.16017598205627,
+   "skill": 0.1881618462187279,
+   "coverage80": 0.7719298245614035,
+   "mean_actual": 104.80450806503437,
+   "label": "Rec yds"
+  },
+  {
+   "position": "TE",
+   "stat": "rec_td",
+   "n": 171,
+   "model_mae": 0.8458421695263798,
+   "baseline_mae": 1.0023124522510451,
+   "skill": 0.1561092874514891,
+   "coverage80": 0.8713450292397661,
+   "mean_actual": 0.9440427993059574,
+   "label": "Rec TD"
+  }
+ ],
+ "components": [
+  {
+   "position": "QB",
+   "component": "pass_att per game",
+   "n": 160,
+   "model_mae": 7.786394600168833,
+   "baseline_mae": 9.314089624702921,
+   "skill": 0.16401979002674827
+  },
+  {
+   "position": "QB",
+   "component": "rush_car per game",
+   "n": 160,
+   "model_mae": 2.225543674246308,
+   "baseline_mae": 2.373791120794618,
+   "skill": 0.06245176555327436
+  },
+  {
+   "position": "QB",
+   "component": "cmp_rate",
+   "n": 72,
+   "model_mae": 0.040160050976291634,
+   "baseline_mae": 0.040160050976291634,
+   "skill": 0.0
+  },
+  {
+   "position": "QB",
+   "component": "ypa",
+   "n": 72,
+   "model_mae": 0.8492797023258927,
+   "baseline_mae": 0.8121384893898993,
+   "skill": -0.0457326101659028
+  },
+  {
+   "position": "QB",
+   "component": "pass_td_rate",
+   "n": 72,
+   "model_mae": 0.01694141657401525,
+   "baseline_mae": 0.01694141657401525,
+   "skill": 0.0
+  },
+  {
+   "position": "QB",
+   "component": "int_rate",
+   "n": 72,
+   "model_mae": 0.010580928903167884,
+   "baseline_mae": 0.010580928903167884,
+   "skill": 0.0
+  },
+  {
+   "position": "QB",
+   "component": "ypc",
+   "n": 72,
+   "model_mae": 1.6862127175105341,
+   "baseline_mae": 1.6862127175105341,
+   "skill": 0.0
+  },
+  {
+   "position": "QB",
+   "component": "rush_td_rate",
+   "n": 72,
+   "model_mae": 0.02467685231500109,
+   "baseline_mae": 0.02467685231500109,
+   "skill": 0.0
+  },
+  {
+   "position": "RB",
+   "component": "rush_car per game",
+   "n": 178,
+   "model_mae": 3.853130116752897,
+   "baseline_mae": 4.023110830864478,
+   "skill": 0.04225106422809033
+  },
+  {
+   "position": "RB",
+   "component": "rec per game",
+   "n": 178,
+   "model_mae": 0.5600493972943226,
+   "baseline_mae": 0.5672196186812937,
+   "skill": 0.012640996804096583
+  },
+  {
+   "position": "RB",
+   "component": "ypc",
+   "n": 123,
+   "model_mae": 0.86947308433266,
+   "baseline_mae": 0.86947308433266,
+   "skill": 0.0
+  },
+  {
+   "position": "RB",
+   "component": "rush_td_rate",
+   "n": 123,
+   "model_mae": 0.023567992245162803,
+   "baseline_mae": 0.02365635721117064,
+   "skill": 0.0037353581204002673
+  },
+  {
+   "position": "RB",
+   "component": "ypr",
+   "n": 77,
+   "model_mae": 2.08673291323663,
+   "baseline_mae": 2.08673291323663,
+   "skill": 0.0
+  },
+  {
+   "position": "RB",
+   "component": "rec_td_rate",
+   "n": 77,
+   "model_mae": 0.04523185671038748,
+   "baseline_mae": 0.04523185671038748,
+   "skill": 0.0
+  },
+  {
+   "position": "WR",
+   "component": "rec per game",
+   "n": 404,
+   "model_mae": 1.1096667729565084,
+   "baseline_mae": 1.2922293039158854,
+   "skill": 0.14127719469458844
+  },
+  {
+   "position": "WR",
+   "component": "ypr",
+   "n": 236,
+   "model_mae": 2.634031384578389,
+   "baseline_mae": 2.634031384578389,
+   "skill": 0.0
+  },
+  {
+   "position": "WR",
+   "component": "rec_td_rate",
+   "n": 236,
+   "model_mae": 0.05425544933131615,
+   "baseline_mae": 0.05425544933131615,
+   "skill": 0.0
+  },
+  {
+   "position": "TE",
+   "component": "rec per game",
+   "n": 171,
+   "model_mae": 0.5846786910618609,
+   "baseline_mae": 0.6954011997039304,
+   "skill": 0.15922104921476998
+  },
+  {
+   "position": "TE",
+   "component": "ypr",
+   "n": 66,
+   "model_mae": 2.1500850166380183,
+   "baseline_mae": 2.1500850166380183,
+   "skill": 0.0
+  },
+  {
+   "position": "TE",
+   "component": "rec_td_rate",
+   "n": 66,
+   "model_mae": 0.05449034485264882,
+   "baseline_mae": 0.053833562634917946,
+   "skill": -0.012200236907688344
+  }
+ ],
+ "eras": [
+  {
+   "position": "QB",
+   "era": "2021-22 (pre clock rule)",
+   "n": 94,
+   "model_mae": 11.198686187754161,
+   "baseline_mae": 10.293609477739862,
+   "skill": -0.08792607801680696
+  },
+  {
+   "position": "QB",
+   "era": "2023+ (clock rule)",
+   "n": 406,
+   "model_mae": 8.143953358151325,
+   "baseline_mae": 9.22524479816641,
+   "skill": 0.11721005389797345
+  },
+  {
+   "position": "RB",
+   "era": "2021-22 (pre clock rule)",
+   "n": 84,
+   "model_mae": 3.699157616392827,
+   "baseline_mae": 3.9050433737401034,
+   "skill": 0.05272303983402027
+  },
+  {
+   "position": "RB",
+   "era": "2023+ (clock rule)",
+   "n": 406,
+   "model_mae": 3.8996273535738695,
+   "baseline_mae": 4.017029573083837,
+   "skill": 0.029226127757839504
+  },
+  {
+   "position": "TE",
+   "era": "2023+ (clock rule)",
+   "n": 352,
+   "model_mae": 0.6015540243374562,
+   "baseline_mae": 0.6916777340697362,
+   "skill": 0.13029725447717477
+  },
+  {
+   "position": "WR",
+   "era": "2021-22 (pre clock rule)",
+   "n": 165,
+   "model_mae": 1.3273880831517648,
+   "baseline_mae": 1.4655324630275008,
+   "skill": 0.09426224485696955
+  },
+  {
+   "position": "WR",
+   "era": "2023+ (clock rule)",
+   "n": 891,
+   "model_mae": 1.1051530000589325,
+   "baseline_mae": 1.2640981716054647,
+   "skill": 0.12573799655501783
+  }
+ ],
+ "starter": {
+  "n": 52,
+  "model_mae": 5.773787253856644,
+  "baseline_mae": 12.142506926698646
+ },
+ "starter_by_pos": {
+  "QB": {
+   "n": 52,
+   "model_mae": 5.773787253856644,
+   "baseline_mae": 12.142506926698646
+  },
+  "RB": {
+   "n": 88,
+   "model_mae": 3.457468040900383,
+   "baseline_mae": 3.9195259482774145
+  },
+  "WR": {
+   "n": 130,
+   "model_mae": 0.9485143380256607,
+   "baseline_mae": 1.6954203391371392
+  },
+  "TE": {
+   "n": 47,
+   "model_mae": 0.7609084804449291,
+   "baseline_mae": 1.112843654194013
+  }
+ },
+ "shap": {
+  "QB": {
+   "vol:pass_att": {
+    "o1_ppa_pass": 0.2346,
+    "o1_pass_td_rate": 0.1007,
+    "orig_talent": 0.0759,
+    "recruit_rating": 0.0756,
+    "o1_usage_pass": 0.0737,
+    "o2_ypc": 0.0727,
+    "o2_pass_att_pg": 0.0665,
+    "o1_games": 0.0628
+   },
+   "eff:ypa": {
+    "dest_talent": 0.0932,
+    "o1_rush_td_rate": 0.0874,
+    "dest_pos_usage_prev": 0.0732,
+    "dest_line_yards": 0.0655,
+    "recruit_rating": 0.0454,
+    "o1_cmp_rate": 0.0411,
+    "orig_line_yards": 0.0401,
+    "o1_pass_att_pg": 0.0383
+   }
+  },
+  "RB": {
+   "vol:rush_car": {
+    "o1_rush_td_rate": 0.1609,
+    "o1_usage_rush": 0.0978,
+    "dest_talent": 0.0784,
+    "prior_rush_car": 0.0734,
+    "o1_rush_car_pg": 0.0506,
+    "dest_pass_rate": 0.043,
+    "o2_rush_car_pg": 0.0427,
+    "orig_plays_pg": 0.0424
+   },
+   "eff:ypc": {
+    "dest_line_yards": 0.0367,
+    "o1_ypr": 0.0304,
+    "dest_plays_pg": 0.0168,
+    "dest_talent": 0.0154,
+    "o2_games": 0.0139,
+    "dest_off_ppa": 0.012,
+    "o2_ypc": 0.0074,
+    "recruit_rating": 0.0058
+   }
+  },
+  "WR": {
+   "vol:rec": {
+    "o1_ypr": 0.1997,
+    "o2_ypr": 0.1275,
+    "o2_ppa_all": 0.111,
+    "o1_games": 0.0897,
+    "orig_off_ppa": 0.0715,
+    "prior_rec": 0.0567,
+    "o1_team_games": 0.0506,
+    "orig_talent": 0.0497
+   },
+   "eff:ypr": {
+    "o2_ypr": 0.0599,
+    "o1_ppa_all": 0.0578,
+    "dest_pass_rate": 0.0524,
+    "orig_pass_ppa": 0.0414,
+    "o1_ypr": 0.0386,
+    "dest_talent": 0.035,
+    "o1_rec_td_rate": 0.0309,
+    "dest_line_yards": 0.0171
+   }
+  },
+  "TE": {
+   "vol:rec": {
+    "recruit_rating": 0.238,
+    "o2_ppa_all": 0.2107,
+    "o2_rec_pg": 0.1408,
+    "o1_rec_td_rate": 0.1237,
+    "dest_pass_ppa": 0.0922,
+    "prior_rec": 0.0834,
+    "o1_ypr": 0.0702,
+    "years_since_hs": 0.0698
+   },
+   "eff:ypr": {
+    "o1_ypr": 0.0394,
+    "orig_line_yards": 0.0138,
+    "prior_ypr": 0.0121,
+    "orig_stuff_rate": 0.0,
+    "orig_pass_rate": 0.0,
+    "dest_pass_rate": 0.0,
+    "orig_talent": 0.0,
+    "dest_talent": 0.0
+   }
+  }
+ },
+ "eff_use_prior": {
+  "QB": {
+   "cmp_rate": true,
+   "ypa": false,
+   "pass_td_rate": true,
+   "int_rate": true,
+   "ypc": true,
+   "rush_td_rate": true
+  },
+  "RB": {
+   "ypc": true,
+   "rush_td_rate": false,
+   "ypr": true,
+   "rec_td_rate": true
+  },
+  "WR": {
+   "ypr": true,
+   "rec_td_rate": true
+  },
+  "TE": {
+   "ypr": true,
+   "rec_td_rate": false
+  }
+ },
+ "train_counts": {
+  "QB": 389,
+  "RB": 380,
+  "TE": 251,
+  "WR": 784
+ },
+ "holdout_counts": {
+  "QB": 160,
+  "RB": 178,
+  "TE": 171,
+  "WR": 404
+ }
+}

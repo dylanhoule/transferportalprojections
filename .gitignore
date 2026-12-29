@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# CFBD terms forbid redistributing raw data
+data/raw/
+data/clean/
+data/models/
+.stamps/
+site/node_modules/
+site/dist/
+# working report with raw CFBD rows (not redistributable)
+reports/unmatched_transfers.csv
+# notes and docs
+*.md
+*.pdf
+# generated reports
+reports/
+# local clutter
+.DS_Store
+*.tsbuildinfo
